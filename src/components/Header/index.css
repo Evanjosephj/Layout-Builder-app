@@ -1,0 +1,10 @@
+.header-container {
+  background-color: #cbd5e1;
+  padding: 10px;
+  text-align: center;
+}
+
+.header-text {
+  color: #475569;
+  font-weight: bold;
+}
